@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Afferent Support</title>
+  <meta name="description" content="Support information for Afferent.">
+  <link rel="canonical" href="https://bstephens16.github.io/afferent/support/">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #050608;
+      --panel: #15181d;
+      --text: #f4f7f4;
+      --muted: #a8b0aa;
+      --line: #2a3037;
+      --accent: #58a6ff;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 18px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+    }
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 56px 24px 72px;
+    }
+    a { color: var(--accent); }
+    h1 {
+      font-size: clamp(40px, 7vw, 68px);
+      line-height: 1;
+      margin: 0 0 18px;
+      letter-spacing: 0;
+    }
+    h2 {
+      margin-top: 40px;
+      font-size: 25px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+    p, li { color: var(--muted); }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px;
+      margin: 22px 0;
+    }
+    .top-link {
+      display: inline-block;
+      margin-bottom: 30px;
+      text-decoration: none;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      margin-top: 48px;
+      padding-top: 24px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="top-link" href="../">Afferent</a>
+    <h1>Afferent Support</h1>
+    <div class="panel">
+      <p>Afferent is a workout-first strength training app for logging serious sessions quickly and reviewing source-labeled wellness context from optional connections like Apple Health, Apple Watch, Apple Calendar, Oura via Apple Health, delayed Apple Health glucose, and local Signal Summaries.</p>
+    </div>
+
+    <h2>Current Beta Scope</h2>
+    <ul>
+      <li>Local-first strength workout logging.</li>
+      <li>Program browsing, planned workouts, History, and Body Response review.</li>
+      <li>Wheel-first set entry with previous-set reuse and automatic rest timing.</li>
+      <li>Optional Apple Calendar visibility for planned workouts.</li>
+      <li>Optional Apple Health, Apple Watch, Oura via Apple Health, delayed Apple Health glucose, and Signal Summary context.</li>
+      <li>Local export and local delete controls in Settings.</li>
+    </ul>
+    <p>Workout logging does not require a live integration. If a connection is unavailable, denied, or not configured, the app should keep workout logging usable and show a clear repair state.</p>
+
+    <h2>How To Get Help</h2>
+    <p>For beta builds, use TestFlight feedback when available. If you received a direct beta invitation, use that invitation channel for support, bug reports, privacy questions, and local data export/delete help.</p>
+    <p>Do not send secrets, provider tokens, raw health exports, Apple account information, screenshots with private data, or sensitive personal details in support requests.</p>
+
+    <h2>What To Include In A Bug Report</h2>
+    <ul>
+      <li>Afferent build number.</li>
+      <li>Device model.</li>
+      <li>iOS or watchOS version.</li>
+      <li>Which screen or flow had the issue.</li>
+      <li>Steps to reproduce.</li>
+      <li>What you expected to happen.</li>
+      <li>What actually happened.</li>
+      <li>Whether optional connections were enabled, such as Apple Calendar, Apple Health, Apple Watch, Oura via Apple Health, delayed Apple Health glucose, or Signal Summaries.</li>
+    </ul>
+    <p>Do not include raw HealthKit samples, Oura payloads, glucose exports, AI prompts, provider callback URLs, access tokens, refresh tokens, certificates, provisioning profiles, or Apple account data.</p>
+
+    <h2>Data Export And Delete Help</h2>
+    <p>Afferent includes local data export and local data delete controls in Settings. These controls help you review or remove local workout, planned workout, source-record, Signal Summary, preference, custom-program, and custom-exercise data from the app.</p>
+    <p>Deleting local data does not delete starter exercise or program libraries. If a future beta uses optional server-side connection state, backend account-data deletion is handled separately from local workout history.</p>
+
+    <h2>Fitness And Wellness Boundary</h2>
+    <p>Afferent is for fitness and wellness insight. It is not an emergency support channel, not a medical device, and not a substitute for professional advice. Glucose context, when available, is delayed Apple Health evidence for lifestyle review and is not real-time coaching.</p>
+
+    <h2>Known Beta Limitations</h2>
+    <ul>
+      <li>Some live integration checks require a physical device, paired Apple Watch, real Apple Calendar permissions, or intentionally shared Apple Health samples.</li>
+      <li>Oura beta support is centered on Oura-originated Apple Health samples. Oura Readiness Score, Sleep Score, Activity Score, Oura HRV, temperature deviation, SpO2, tags, and ring metadata are not available through Apple Health and should not be expected unless a future direct Oura path is intentionally enabled.</li>
+      <li>Provider-generated Signal Summary wording is off by default unless a guarded backend/runtime configuration is intentionally enabled.</li>
+    </ul>
+
+    <footer>
+      <p>Last updated May 4, 2026. See also the <a href="../privacy/">Afferent Privacy Policy</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>

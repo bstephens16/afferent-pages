@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Afferent Privacy Policy</title>
+  <meta name="description" content="Privacy policy for Afferent.">
+  <link rel="canonical" href="https://bstephens16.github.io/afferent/privacy/">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #050608;
+      --panel: #15181d;
+      --text: #f4f7f4;
+      --muted: #a8b0aa;
+      --line: #2a3037;
+      --accent: #58a6ff;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 18px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+    }
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 56px 24px 72px;
+    }
+    a { color: var(--accent); }
+    h1 {
+      font-size: clamp(40px, 7vw, 68px);
+      line-height: 1;
+      margin: 0 0 18px;
+      letter-spacing: 0;
+    }
+    h2 {
+      margin-top: 40px;
+      font-size: 25px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+    p, li { color: var(--muted); }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px;
+      margin: 22px 0;
+    }
+    .top-link {
+      display: inline-block;
+      margin-bottom: 30px;
+      text-decoration: none;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      margin-top: 48px;
+      padding-top: 24px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="top-link" href="../">Afferent</a>
+    <h1>Afferent Privacy Policy</h1>
+    <div class="panel">
+      <p>Effective date: May 4, 2026</p>
+      <p>Afferent is a workout-first strength training app. The MVP is local-first: workout history, planned workouts, local analytics, normalized source records, Signal Summary history, preferences, custom programs, and custom exercises are stored on device by default.</p>
+      <p>Afferent does not include advertising SDKs or cross-app tracking behavior in the MVP.</p>
+    </div>
+
+    <h2>Local-First Workout Data</h2>
+    <p>Core workout data is intended to stay on device. This includes exercises and programs, planned workouts, active workout logs, completed workout history, set values, RPE, notes, rest timing, local analytics, local Body Response and Signal Summary records, local preferences, and connection-state copy.</p>
+    <p>The app includes local export and local delete controls in Settings.</p>
+
+    <h2>Optional Apple Calendar Access</h2>
+    <p>Apple Calendar access is optional. Quick Add creates events through an Apple Calendar add flow. Managed Sync requires full Calendar access so Afferent can update or delete app-created planned workout events and avoid duplicate events.</p>
+    <p>Calendar events created by Afferent can include an `afferent://planned-workout/{id}` deep link back to the planned workout. Workout logging remains available if Calendar access is denied or disabled.</p>
+
+    <h2>Optional Apple Health And Apple Watch Access</h2>
+    <p>Apple Health and Apple Watch access are optional and requested at point of need. Afferent may ask to read selected workout, recovery, sleep, respiratory, and delayed glucose signals when those features are used. Afferent may ask to write workout summaries to Apple Health after a completed workout.</p>
+    <p>Apple Watch support can show live workout context when available. If a paired Watch is unavailable or disconnected, iPhone workout logging remains the primary path.</p>
+
+    <h2>Optional Oura Via Apple Health</h2>
+    <p>The preferred beta Oura path reads Oura-originated samples from Apple Health when the user enables Oura sharing to Apple Health and grants Afferent the needed Health access.</p>
+    <p>This path can use source-labeled sleep, overnight heart-rate context, respiratory rate, activity, and workout samples when Oura writes them to Apple Health. Apple Health does not provide Oura Readiness Score, Sleep Score, Activity Score, Oura HRV, temperature deviation, SpO2, tags, or ring metadata, so Afferent should not invent those values from Apple Health.</p>
+    <p>Direct/backend Oura OAuth is optional future infrastructure for proprietary Oura scores and is not required for normal beta workout logging or Oura via Apple Health context.</p>
+
+    <h2>Optional Delayed Apple Health Glucose Context</h2>
+    <p>Afferent can read blood glucose samples from Apple Health when the user grants access. Glucose context is delayed when sourced through Apple Health and is used for wellness and lifestyle review only. The MVP does not include direct Dexcom or Stelo API integration and does not provide real-time glucose coaching.</p>
+    <p>No direct Dexcom or Stelo API is included in the MVP.</p>
+
+    <h2>Signal Summaries And Evidence</h2>
+    <p>Signal Summaries are evidence-backed summaries built from local workout and source-labeled context. They can be turned On or Paused in Settings.</p>
+    <p>Local evidence summaries are available without a live provider. Generated provider wording is off by default unless intentionally configured through a guarded backend/runtime path. Afferent should preserve evidence drawers and fallback wording if a provider is unavailable or disabled.</p>
+
+    <h2>Optional Backend Connection State</h2>
+    <p>The MVP backend is limited to optional connection support, such as direct Oura OAuth infrastructure when intentionally enabled, and optional generated Signal Summary wording when intentionally configured.</p>
+    <p>Backend account-data deletion clears server-side token or connection state for the MVP connection path. Workout history remains local-first and is not the backend source of truth.</p>
+
+    <h2>What Afferent Does Not Do</h2>
+    <ul>
+      <li>Include advertising SDKs in the MVP.</li>
+      <li>Use data for cross-app tracking.</li>
+      <li>Require live integrations for workout logging.</li>
+      <li>Include direct Dexcom or Stelo APIs in the MVP.</li>
+      <li>Store raw HealthKit, Oura, glucose, or AI prompt payloads in public docs or support messages.</li>
+      <li>Ask users to send provider tokens, certificates, provisioning profiles, Apple account details, or raw health exports to support.</li>
+    </ul>
+
+    <h2>Data Retention And Deletion</h2>
+    <p>Local data remains on device until the user deletes it, removes the app, or the operating system removes app data. Settings includes local export and local delete controls.</p>
+    <p>Optional backend connection state, when intentionally used, should be removable through backend account-data deletion. Support requests should avoid private account identifiers and should never include provider tokens or raw health payloads.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions during beta, use TestFlight feedback when available or the same direct beta invitation channel used for support. Do not send secrets, raw provider payloads, health exports, Apple account data, AI prompts, access tokens, refresh tokens, certificates, or provisioning profiles in privacy messages.</p>
+
+    <h2>Updates</h2>
+    <p>This policy should be reviewed before every TestFlight or App Store submission and updated when the release configuration changes, especially if live provider integrations, backend storage, analytics, crash reporting, accounts, or data-sharing behavior change.</p>
+
+    <footer>
+      <p>Last updated May 4, 2026. See also <a href="../support/">Afferent Support</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>
